@@ -1,0 +1,3 @@
+hello vim!!!!
+hahaha!!!
+This is Vim practice
